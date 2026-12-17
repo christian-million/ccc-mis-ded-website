@@ -1,0 +1,29 @@
+/*-- scss:defaults --*/
+// CCCCO brand palette and typefaces. Gold is an accent only: never use it for
+// text or as a text background.
+$ccc-blue:        #002F6D;
+$ccc-grey:        #555759;
+$ccc-medium-blue: #0066BA;
+$ccc-gold:        #FFB600;
+$ccc-tint:        #F4F6F9;  // not a brand color: a pale blue-grey for panels
+
+$primary:        $ccc-blue;
+$link-color:     $ccc-medium-blue;
+$body-color:     $ccc-grey;
+$headings-color: $ccc-blue;
+
+// Loaded from Google Fonts. Offline, the fallbacks are used.
+$web-font-path: "https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap";
+$font-family-sans-serif: "Source Sans 3", "Source Sans Pro", "Segoe UI", Arial, sans-serif;
+$headings-font-family:   "Crimson Text", Georgia, serif;
+$headings-font-weight:   600;
+
+/*-- scss:rules --*/
+// Site-wide rules and navigation. Element and domain pages: element.scss.
+// Home page: home.scss.
+.navbar { border-bottom: 4px solid $ccc-gold; }
+.navbar .nav-link.active { text-decoration: underline; text-decoration-color: $ccc-gold; text-decoration-thickness: 3px; text-underline-offset: 6px; }
+
+// Let each column size to its content instead of Pandoc's equal widths.
+main table col { width: auto !important; }
+main table thead th { color: $ccc-blue; border-bottom: 2px solid $ccc-blue; }

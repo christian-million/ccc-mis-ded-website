@@ -1,0 +1,12 @@
+Version {{{version}}} of the data: {{{domain_count}}} domains and {{{element_count}}} elements.
+
+{{#categories}}
+## {{{category}}} {.category}
+
+| Domain | Title | Submitted | Elements |
+|---|---|---|---|
+{{#items}}
+| {{{link}}} | {{{domain_title}}} | {{{submitted}}} | {{{count}}} |
+{{/items}}
+
+{{/categories}}

@@ -1,0 +1,8 @@
+/*-- scss:rules --*/
+// Home page: one block per category (headings get the class in _templates/_domain-list.qmd).
+.category > h2 { border-bottom: none; border-left: 5px solid $ccc-gold; padding-left: 0.7rem; margin-top: 2.2rem; }
+.category th:first-child, .category td:first-child { width: 6rem; font-weight: 700; }
+.category th:nth-child(3), .category td:nth-child(3) { width: 11rem; font-size: 0.9rem; }
+.category th:last-child, .category td:last-child { width: 6rem; text-align: right; }
+.orientation { background: $ccc-tint; border-radius: 4px; padding: 0.2rem 1.2rem 0.6rem; }
+.orientation > h2 { border-bottom: none; font-size: 1.35rem; }

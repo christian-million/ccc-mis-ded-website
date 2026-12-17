@@ -1,0 +1,21 @@
+# Downloaded data and generated pages
+data/
+ded/
+elements.yml
+_variables.yml
+_sidebar.yml
+NOTES.md
+
+# Quarto output and cache
+_site/
+/.quarto/
+**/*.quarto_ipynb
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Logs and local secrets
+build.log
+.Renviron

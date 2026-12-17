@@ -1,0 +1,21 @@
+---
+title: "All elements"
+listing:
+  contents: elements.yml
+  type: table
+  fields: [element, name, domain, element-type, status, element-format]
+  field-display-names:
+    element: "ID"
+    name: "Name"
+    domain: "Domain"
+    element-type: "Type"
+    status: "Status"
+    element-format: "Format"
+  field-links: [element, name]
+  field-types:
+    order: number
+  sort: "order"
+  sort-ui: [element, name, domain, status]
+  filter-ui: [element, name, domain, element-type, status]
+  page-size: 50
+---

@@ -1,0 +1,12 @@
+---
+title: "CCCCO MIS Data Element Dictionary"
+---
+
+This is an unofficial, browsable version of the California Community Colleges Chancellor's Office (CCCCO) MIS Data Element Dictionary.
+
+[Browse the data element dictionary](dictionary.qmd)
+
+Pick a category below, search, or see the [full element index](elements.qmd).
+
+{{< include ded/_domains.qmd >}}
+

@@ -1,0 +1,52 @@
+project:
+  type: website
+
+metadata-files:
+  - _sidebar.yml
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles/styles.scss
+      - styles/elements.scss
+      - styles/home.scss
+    toc: true
+    toc-depth: 3
+
+website:
+  title: "CCCCO MIS Data Element Dictionary"
+  repo-url: https://github.com/christian-million/ccc-mis-ded-website
+  repo-actions: [source]
+
+# FOOTER ####
+# ded-version comes from _variables.yml, which _scripts/build.R writes.
+  page-footer:
+    left: "Data: [ccc-mis-ded](https://github.com/christian-million/ccc-mis-ded) version {{< var ded-version >}}"
+    right: "[Official CCCCO MIS Data Element Dictionary](https://webdata.cccco.edu/ded/ded.htm)"
+
+# NAVBAR ####
+  navbar:
+    title: "MIS Data Element Dictionary"
+    background: "#002F6D"
+    search: true
+    tools:
+      - icon: github
+        href:  https://github.com/christian-million/ccc-mis-ded-website
+
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "DED"
+        href: dictionary.qmd
+      - text: "All Elements"
+        href: elements.qmd
+
+    right:
+      - text: "{{< var ded-version >}}"
+        href: https://github.com/christian-million/ccc-mis-ded
+      - text: "About"
+        href: about.qmd
+
+# SIDEBAR ####
+# Written to _sidebar.yml by _scripts/build.R. Edit categories.yml to change it.

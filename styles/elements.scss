@@ -1,0 +1,28 @@
+/*-- scss:rules --*/
+// Element and domain pages. Each section has the class given to its heading in
+// templates/*.qmd, so ".codes" styles everything under "## Codes {.codes}".
+
+// Summary card at the top of an element page.
+.facts { background: $ccc-tint; border-top: 3px solid $ccc-gold; border-radius: 4px; padding: 0.9rem 1.2rem; margin-bottom: 1.5rem; }
+.facts ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 0.4rem 1.5rem; list-style: none; padding: 0; margin: 0; }
+.facts li:first-child { grid-column: 1 / -1; }
+.facts p { margin: 0; }
+.status-deleted { color: #a4161a; font-weight: 700; }
+
+// Codes: short codes stay narrow and monospaced.
+.codes td:first-child { font-family: $font-family-monospace; font-weight: 600; color: $ccc-blue; padding-right: 1.5rem; }
+
+// Processing edits: compact, with the edit ID on one line.
+.processing-edits table { font-size: 0.92rem; }
+.processing-edits td:first-child { font-family: $font-family-monospace; white-space: nowrap; padding-right: 1.5rem; }
+
+// Record layout: fixed-width columns line up like the file does.
+.record-layout table { font-size: 0.9rem; }
+.record-layout td { font-family: $font-family-monospace; }
+.record-layout td:first-child, .record-layout td:nth-child(n+5) { white-space: nowrap; }
+.record-layout th:nth-child(n+5), .record-layout td:nth-child(n+5) { text-align: right; }
+
+// Reference material that should stay quiet.
+// The h2 carries the section class too, so shrink only what sits under it.
+section.change-history > :not(h2), section.referenced-by > :not(h2), section.used-to-derive > :not(h2) { font-size: 0.9rem; }
+.change-history td:first-child { white-space: nowrap; padding-right: 1.5rem; }

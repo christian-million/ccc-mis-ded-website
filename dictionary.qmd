@@ -1,0 +1,7 @@
+---
+title: "Data Element Dictionary"
+---
+
+See also the [official DED](https://webdata.cccco.edu/ded/ded.htm).
+
+{{< include ded/_domains.qmd >}}

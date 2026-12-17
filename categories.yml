@@ -1,0 +1,46 @@
+# Categories and domains, in the order shown on the home page and sidebar.
+# Any domain in the data but not listed here appears under "Other".
+
+"Student Records":
+  SB: "Student Basic"
+  STD: "Student Characteristics (derived)"
+  SX: "Enrollment"
+  SXD: "Enrollment (derived)"
+  SP: "Program Awards"
+  SCD: "Student Term (derived)"
+
+"Courses & Sections":
+  CB: "Course"
+  XB: "Section"
+  XBD: "Section (derived)"
+  XF: "Session"
+  XE: "Faculty Assignment"
+
+"Student Services & Programs":
+  SG: "Special Populations"
+  SS: "Student Success"
+  SF: "Financial Aid"
+  SE: "EOPS"
+  SD: "DSPS"
+  SC: "CalWORKs"
+  SV: "VTEA"
+  SN: "Nursing"
+  VR: "Vision Aligned Reporting"
+  PP: "Pilot Programs"
+  SM: "Matriculation"
+
+"Assessment, Placement & CPL":
+  AA: "Adult Education Assessment"
+  SA: "Student Assessment"
+  SL: "Placement"
+  SY: "Credit for Prior Learning"
+
+"Employees":
+  EB: "Demographics"
+  EBD: "Characteristics (derived)"
+  EJ: "Assignment"
+
+"Reporting":
+  GI: "General Elements"
+  CC: "College Calendar"
+  SI: "Domains & Formats"

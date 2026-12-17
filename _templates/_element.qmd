@@ -1,0 +1,147 @@
+---
+title: "{{{title}}}"
+order: {{{order}}}
+---
+
+{{#deleted}}
+::: {.callout-warning}
+This element is marked **deleted** in the DED.
+:::
+{{/deleted}}
+
+::: {.facts}
+- **Domain:** {{{domain_link}}}
+- **Type:** {{{element_type}}}
+- **Status:** {{#deleted}}[deleted]{.status-deleted}{{/deleted}}{{^deleted}}{{{status}}}{{/deleted}}
+- **Format:** {{{format}}}
+
+{{#aliases}}
+- **Aliases:** {{{text}}}
+{{/aliases}}
+
+{{#pdf}}
+- **Official PDF:** [{{{id}}} (PDF)](<{{{text}}}>)
+{{/pdf}}
+:::
+
+{{#definition}}
+## Definition {.definition}
+
+{{{text}}}
+
+{{/definition}}
+
+{{#derived_from}}
+## Derived from {.derived-from}
+
+{{#items}}
+{{{intro}}}
+
+{{#sources}}
+- {{{link}}} {{{listed_name}}}
+{{/sources}}
+
+{{/items}}
+{{/derived_from}}
+
+{{#derivation}}
+## Derivation {.derivation}
+
+{{#items}}
+{{#subheading}}
+### {{{heading}}}
+
+{{/subheading}}
+{{{text}}}
+
+{{/items}}
+{{/derivation}}
+
+{{#coding_instructions}}
+## Coding instructions {.coding-instructions}
+{{{text}}}
+{{/coding_instructions}}
+
+{{#codes}}
+## Codes {.codes}
+
+{{#items}}
+{{#subheading}}
+### {{{heading}}}
+
+{{/subheading}}
+{{{table}}}
+
+{{/items}}
+{{/codes}}
+
+{{#lookup_tables}}
+## Lookup tables {.lookup-tables}
+
+{{#items}}
+{{#subheading}}
+### {{{heading}}}
+
+{{/subheading}}
+{{{table}}}
+
+{{/items}}
+{{/lookup_tables}}
+
+{{#processing_notes}}
+## Processing notes {.processing-notes}
+{{{text}}}
+{{/processing_notes}}
+
+{{#processing_edits}}
+## Processing edits {.processing-edits}
+
+{{#items}}
+### {{{type}}}
+
+| Edit | Rule |
+|---|---|
+{{#items}}
+| {{{edit_id}}} | {{{rule}}} |
+{{/items}}
+
+{{/items}}
+{{/processing_edits}}
+
+{{#legal_references}}
+## Legal references {.legal-references}
+
+{{#items}}
+**{{{citation}}}**
+{{{text}}}
+{{/items}}
+
+{{/legal_references}}
+{{#change_history}}
+## Change history {.change-history}
+
+| Date | Action | Description |
+|---|---|---|
+{{#items}}
+| {{{date}}} | {{{action}}} | {{{change}}} |
+{{/items}}
+
+{{/change_history}}
+{{#used_to_derive}}
+## Used to derive {.used-to-derive}
+
+{{#items}}
+- {{{link}}} {{{name}}}
+{{/items}}
+
+{{/used_to_derive}}
+{{#referenced_by}}
+## Referenced by {.referenced-by}
+
+{{#items}}
+- {{{link}}} {{{name}}}
+{{/items}}
+{{#domains}}
+- {{{link}}}
+{{/domains}}
+{{/referenced_by}}

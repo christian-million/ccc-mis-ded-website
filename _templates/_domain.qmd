@@ -1,0 +1,50 @@
+---
+title: "{{{title}}}"
+---
+
+{{#pdf}}
+**Official PDF:** <{{{text}}}>
+{{/pdf}}
+
+{{#general_note}}
+
+{{/general_note}}
+
+{{#description}}
+## Description {.description}
+
+{{{text}}}
+
+{{/description}}
+{{#notes}}
+## Notes {.notes}
+
+{{{text}}}
+
+{{/notes}}
+{{#record_layout}}
+## Record layout {.record-layout}
+
+{{#items}}
+### Record {{{record}}}: {{{name}}}{{#length}} (length {{{text}}}){{/length}}
+
+| Field | Name | Format | Key | Start | End |
+|---|---|---|---|---|---|
+{{#fields}}
+| {{{link}}} | {{{name}}} | {{{format}}} | {{{key}}} | {{{start}}} | {{{end}}} |
+{{/fields}}
+
+{{/items}}
+{{/record_layout}}
+## Elements {.elements}
+
+{{#elements}}
+| ID | Name | Type | Status | Format |
+|---|---|---|---|---|
+{{#items}}
+| {{{link}}} | {{{name}}} | {{{element_type}}} | {{{status}}} | {{{format}}} |
+{{/items}}
+{{/elements}}
+{{^elements}}
+No element pages for this domain.
+{{/elements}}
